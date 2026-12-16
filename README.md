@@ -24,3 +24,4 @@
 
 ## النشر من GitHub
 محتاج سرّين في الريبو: `CLOUDFLARE_API_TOKEN` و `CLOUDFLARE_ACCOUNT_ID`.
+
